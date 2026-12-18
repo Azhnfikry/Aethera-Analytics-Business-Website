@@ -16,8 +16,7 @@ const ENGAGEMENT_PARTNERS = [
 ];
 
 const TEAM = [
-  { name: 'Azhan Fikri', initials: 'AF', role: 'Co-founder, Product & Business Operations' },
-  { name: 'Bryan Lai', initials: 'BL', role: 'Co-founder, Technical Lead (Data & AI)' },
+  { name: 'Azhan Fikri', initials: 'AF', role: 'Founder, Sustainability Data Architect' },
 ];
 
 // Build status shown on solution cards and How It Works items; update here as features ship
@@ -184,7 +183,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-emerald-100/70">
               <div className="flex items-center space-x-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
-                <span className="font-mono text-[9px] font-bold text-emerald-800 tracking-widest uppercase">ABOUT AETHERA & FOUNDERS</span>
+                <span className="font-mono text-[9px] font-bold text-emerald-800 tracking-widest uppercase">ABOUT AETHERA & FOUNDER</span>
               </div>
               <Link
                 to="/about"
@@ -201,7 +200,7 @@ export default function Home() {
                   Building the sustainability data layer for Malaysian companies.
                 </h3>
                 <p className="text-xs text-neutral-600 font-sans font-light leading-relaxed">
-                  Aethera was founded by Azhan Fikri and Bryan Lai to remove the manual data chasing behind sustainability reporting. We turn fragmented data from bills, ERPs and suppliers into a trusted, traceable foundation for carbon accounting and NSRF disclosure.
+                  Aethera was founded by Azhan Fikri to remove the manual data chasing behind sustainability reporting. We turn fragmented data from bills, ERPs and suppliers into a trusted, traceable foundation for carbon accounting and NSRF disclosure.
                 </p>
               </div>
               <div className="sm:col-span-5 space-y-2">

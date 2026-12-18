@@ -85,13 +85,13 @@ export default function AboutUs({ onBack }: AboutUsProps) {
 
         </div>
 
-        {/* Right Column: Co-founder spotlights */}
+        {/* Right Column: Founder spotlight */}
         <div className="lg:col-span-4 space-y-6">
           <div className="bg-white border border-neutral-200 rounded-xl p-6 shadow-sm border-t-4 border-t-emerald-600 relative overflow-hidden">
             <div className="absolute top-0 right-0 w-24 h-24 bg-radial from-emerald-500/5 to-transparent pointer-events-none rounded-full blur-xl"></div>
             
             <h3 className="font-mono text-[9px] font-bold text-neutral-400 tracking-wider uppercase mb-5 block">
-              CO-FOUNDER SPOTLIGHT
+              FOUNDER SPOTLIGHT
             </h3>
 
             {/* Profile Avatar & Bio Header */}
@@ -116,7 +116,7 @@ export default function AboutUs({ onBack }: AboutUsProps) {
               </div>
               <div>
                 <h4 className="font-display font-bold text-base text-neutral-800 leading-tight">Azhan Fikri</h4>
-                <p className="text-xs text-emerald-700 font-mono mt-1">Co-founder, Product & Business Operations</p>
+                <p className="text-xs text-emerald-700 font-mono mt-1">Founder, Sustainability Data Architect</p>
               </div>
             </div>
 
@@ -155,28 +155,6 @@ export default function AboutUs({ onBack }: AboutUsProps) {
               </a>
             </div>
 
-          </div>
-
-          <div className="bg-white border border-neutral-200 rounded-xl p-6 shadow-sm border-t-4 border-t-emerald-600 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-24 h-24 bg-radial from-emerald-500/5 to-transparent pointer-events-none rounded-full blur-xl"></div>
-
-            <h3 className="font-mono text-[9px] font-bold text-neutral-400 tracking-wider uppercase mb-5 block">
-              CO-FOUNDER SPOTLIGHT
-            </h3>
-
-            <div className="flex items-center space-x-4">
-              <div className="w-14 h-14 rounded-full border border-neutral-200 overflow-hidden shrink-0 shadow-inner flex items-center justify-center bg-neutral-100">
-                <div className="flex items-center justify-center w-full h-full bg-gradient-to-tr from-emerald-600 to-teal-500 text-white font-mono text-base font-bold tracking-tight shadow-inner">
-                  BL
-                </div>
-              </div>
-              <div>
-                <h4 className="font-display font-bold text-base text-neutral-800 leading-tight">Bryan Lai</h4>
-                <p className="text-xs text-emerald-700 font-mono mt-1">Co-founder, Technical Lead (Data & AI)</p>
-              </div>
-            </div>
-
-            {/* TODO(content): Bryan Lai's photo, biography, credentials and LinkedIn URL */}
           </div>
 
           {/* Quick contact widget */}
