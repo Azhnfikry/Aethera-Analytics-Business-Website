@@ -1,0 +1,79 @@
+Doc No,Posting Date,Vendor,Description,Quantity,UOM,Amount (RM)
+PV-2501-01,2025-01-10,Tenaga Nasional Berhad,Electricity bill 2025-01 - Shah Alam factory,105812,kWh,53858.31
+PV-2501-02,2025-01-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1495,L,3214.25
+PV-2501-03,2025-01-14,Shell Malaysia,Petrol RON95 - company car,493,L,1010.65
+PV-2501-04,2025-01-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2501-05,2025-01-18,Air Selangor,Water bill - Shah Alam factory,851,m3,1940.28
+PV-2501-06,2025-01-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,358829
+PV-2502-01,2025-02-10,Tenaga Nasional Berhad,Electricity bill 2025-02 - Shah Alam factory,100015,kWh,50907.64
+PV-2502-02,2025-02-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1679,L,3609.85
+PV-2502-03,2025-02-14,Shell Malaysia,Petrol RON95 - company car,489,L,1002.45
+PV-2502-04,2025-02-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2502-05,2025-02-18,Air Selangor,Water bill - Shah Alam factory,790,m3,1801.2
+PV-2502-06,2025-02-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,337740
+PV-2502-07,2025-02-22,ABC Petroleum Sdn Bhd,Diesel bulk delivery - genset,1050,L,2257.5
+PV-2503-01,2025-03-10,Tenaga Nasional Berhad,Electricity bill 2025-03 - Shah Alam factory,116775,kWh,59438.47
+PV-2503-02,2025-03-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1357,L,2917.55
+PV-2503-03,2025-03-14,Shell Malaysia,Petrol RON95 - company car,520,L,1066.0
+PV-2503-04,2025-03-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2503-05,2025-03-18,Air Selangor,Water bill - Shah Alam factory,762,m3,1737.36
+PV-2503-06,2025-03-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,379817
+PV-2504-01,2025-04-10,Tenaga Nasional Berhad,Electricity bill 2025-04 - Shah Alam factory,97387,kWh,49569.98
+PV-2504-02,2025-04-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1403,L,3016.45
+PV-2504-03,2025-04-14,Shell Malaysia,Petrol RON95 - company car,604,L,1238.2
+PV-2504-04,2025-04-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2504-05,2025-04-18,Air Selangor,Water bill - Shah Alam factory,828,m3,1887.84
+PV-2504-06,2025-04-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,309594
+PV-2505-01,2025-05-10,Tenaga Nasional Berhad,Electricity bill 2025-05 - Shah Alam factory,112919,kWh,57475.77
+PV-2505-02,2025-05-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1588,L,3414.2
+PV-2505-03,2025-05-14,Shell Malaysia,Petrol RON95 - company car,499,L,1022.95
+PV-2505-04,2025-05-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2505-05,2025-05-18,Air Selangor,Water bill - Shah Alam factory,796,m3,1814.88
+PV-2505-06,2025-05-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,315475
+PV-2505-07,2025-05-22,ABC Petroleum Sdn Bhd,Diesel bulk delivery - genset,1050,L,2257.5
+PV-2506-01,2025-06-10,Tenaga Nasional Berhad,Electricity bill 2025-06 - Shah Alam factory,107215,kWh,54572.43
+PV-2506-02,2025-06-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1735,L,3730.25
+PV-2506-03,2025-06-14,Shell Malaysia,Petrol RON95 - company car,566,L,1160.3
+PV-2506-04,2025-06-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2506-05,2025-06-18,Air Selangor,Water bill - Shah Alam factory,759,m3,1730.52
+PV-2506-06,2025-06-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,367100
+PV-2507-01,2025-07-10,Tenaga Nasional Berhad,Electricity bill 2025-07 - Shah Alam factory,96903,kWh,49323.63
+PV-2507-02,2025-07-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1565,L,3364.75
+PV-2507-03,2025-07-14,Shell Malaysia,Petrol RON95 - company car,575,L,1178.75
+PV-2507-04,2025-07-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2507-05,2025-07-18,Air Selangor,Water bill - Shah Alam factory,878,m3,2001.84
+PV-2507-06,2025-07-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,354804
+PV-2508-01,2025-08-10,Tenaga Nasional Berhad,Electricity bill 2025-08 - Shah Alam factory,111966,kWh,56990.69
+PV-2508-02,2025-08-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1482,L,3186.3
+PV-2508-03,2025-08-14,Shell Malaysia,Petrol RON95 - company car,531,L,1088.55
+PV-2508-04,2025-08-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2508-05,2025-08-18,Air Selangor,Water bill - Shah Alam factory,855,m3,1949.4
+PV-2508-06,2025-08-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,321621
+PV-2508-07,2025-08-22,ABC Petroleum Sdn Bhd,Diesel bulk delivery - genset,1050,L,2257.5
+PV-2509-01,2025-09-10,Tenaga Nasional Berhad,Electricity bill 2025-09 - Shah Alam factory,96216,kWh,48973.94
+PV-2509-02,2025-09-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1748,L,3758.2
+PV-2509-03,2025-09-14,Shell Malaysia,Petrol RON95 - company car,560,L,1148.0
+PV-2509-04,2025-09-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2509-05,2025-09-18,Air Selangor,Water bill - Shah Alam factory,745,m3,1698.6
+PV-2509-06,2025-09-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,344833
+PV-2510-01,2025-10-10,Tenaga Nasional Berhad,Electricity bill 2025-10 - Shah Alam factory,109493,kWh,55731.94
+PV-2510-02,2025-10-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1321,L,2840.15
+PV-2510-03,2025-10-14,Shell Malaysia,Petrol RON95 - company car,480,L,984.0
+PV-2510-04,2025-10-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2510-05,2025-10-18,Air Selangor,Water bill - Shah Alam factory,825,m3,1881.0
+PV-2510-06,2025-10-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,319920
+PV-2511-01,2025-11-10,Tenaga Nasional Berhad,Electricity bill 2025-11 - Shah Alam factory,97300,kWh,49525.7
+PV-2511-02,2025-11-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1694,L,3642.1
+PV-2511-03,2025-11-14,Shell Malaysia,Petrol RON95 - company car,479,L,981.95
+PV-2511-04,2025-11-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2511-05,2025-11-18,Air Selangor,Water bill - Shah Alam factory,813,m3,1853.64
+PV-2511-06,2025-11-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,364089
+PV-2511-07,2025-11-22,ABC Petroleum Sdn Bhd,Diesel bulk delivery - genset,1050,L,2257.5
+PV-2512-01,2025-12-10,Tenaga Nasional Berhad,Electricity bill 2025-12 - Shah Alam factory,97999,kWh,49881.49
+PV-2512-02,2025-12-12,Petronas Dagangan Bhd,Diesel Euro 5 B10 - lorry fleet card BKL 1234,1433,L,3080.95
+PV-2512-03,2025-12-14,Shell Malaysia,Petrol RON95 - company car,504,L,1033.2
+PV-2512-04,2025-12-16,XYZ Gas Trading,LPG cylinder 14kg x 10 - production,140,kg,300.0
+PV-2512-05,2025-12-18,Air Selangor,Water bill - Shah Alam factory,898,m3,2047.44
+PV-2512-06,2025-12-20,Polymer Supply Sdn Bhd,PP resin and PET resin purchase,60,tonne,355272
+PV-2506-09,2025-06-28,Rumah Anak Yatim Shah Alam,Donation - school supplies for orphanage,,,10000.0
+PV-2511-09,2025-11-15,Persatuan Belia Seksyen 15,Sponsorship - community futsal tournament,,,5000.0
